@@ -1,0 +1,7 @@
+{
+  "name": "maria",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
